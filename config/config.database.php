@@ -1,10 +1,10 @@
 <?php
 
 //konfigurasi server database
-$host = 'localhost';
-$user = 'root';
-$pass = '';
-$debe = 'candy294';
+$hostname = "sql213.byethost9.com";
+$username = "b9_40021037";
+$password = "buatAPA";
+$database = "b9_40021037_candy294";
 
 
 $koneksi = mysqli_connect($host, $user, $pass, "");
